@@ -1,4 +1,4 @@
-![Atlas — Open source. Telegram · Loom · Performance](atlas.svg)
+![Atlas — Open source. Telegram · Loom · Performance](atlas-v2.svg)
 
 ### Focus
 
